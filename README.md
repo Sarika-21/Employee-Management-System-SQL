@@ -37,6 +37,13 @@ The database consists of six interrelated tables:
 | `Leaves` | Records employee leave details, dates and reasons. |
 | `Payroll` | Stores employee payroll transactions, salary details, leave references and total payroll amounts. |
 
+## Entity Relationship Diagram
+
+The ER diagram represents the relationships between the seven database tables, including their primary keys and foreign keys.
+
+![Employee Management System ER Diagram](ER_DIAGRAM.png)
+
+
 ## 🔄 Project Workflow
 
 ### 1. Database Creation
@@ -116,11 +123,11 @@ The project includes 21 SQL analysis questions across five business areas. The c
 
 ### Analysis Results
 
-1. Employee Insights
-2. Job Role and Department Analysis
-3. Qualification and Skills Analysis
-4. Leave and Absence Patterns
-5. Payroll and Compensation
+1. [Employee Insights](Results/01_Employee_insights/)
+2. [Job Role and Department Analysis](Results/02_JobRole_Dept_Analsis/)
+3. [Qualification and Skills Analysis](Results/03_Qualification_and_Skill_Analysis/)
+4. [Leave and Absence Patterns](Results/04_Leave_and_Absence_Patterns/)
+5. [Payroll and Compensation](Results/05_Payroll_Compensation_Analysis/)
 
 Each folder contains screenshots of the executed SQL queries and their corresponding output results.
 
